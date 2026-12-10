@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maine Revitalization Initiative | New life for Maine's paper mills</title>
+<meta name="description" content="Bringing jobs back to rural Maine by turning abandoned paper mills into data centers and solar farms, and helping small towns work smarter with AI.">
+<meta property="og:title" content="Maine Revitalization Initiative">
+<meta property="og:description" content="Maine's paper mills built these towns. They can do it again, as data centers and solar farms.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mainerevitalizationinitiative.com/">
+<meta property="og:image" content="https://www.mainerevitalizationinitiative.com/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1f2b">
+<link rel="canonical" href="https://www.mainerevitalizationinitiative.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/images/hero.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0f1f2b;--night2:#162b3a;--forest:#1e3a2b;--moss:#2f5a41;--sage:#dfe7dc;--gold:#e3b04b;--gold2:#f2cf7c;--cream:#f7f4ec;--paper:#fbfaf5;--ink:#15211b;--muted:#5a665f;--max:1200px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.kicker{font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--moss)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:3px;font-weight:700;font-size:.95rem;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--night)}
+.btn-line{border:1.5px solid rgba(255,255,255,.65);color:#fff}
+.btn-forest{background:var(--forest);color:#fff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:100}
+h2.big{font-size:clamp(2.4rem,4.6vw,3.8rem);color:var(--forest);margin-top:12px}
+p.lead{font-size:1.14rem;color:var(--muted);max-width:680px;margin-top:16px}
+
+/* nav */
+.nav{position:absolute;top:0;left:0;right:0;z-index:20}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:86px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;line-height:1.15}
+.logo small{display:block;font-weight:500;opacity:.75;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.nav ul{list-style:none;display:flex;gap:28px;align-items:center}
+.nav ul a{color:#eef2ee;text-decoration:none;font-weight:600;font-size:.9rem;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.nav ul a:hover{color:var(--gold2)}
+.nav ul a.btn{text-shadow:none;color:var(--night);padding:10px 18px}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;color:#fff;display:flex;align-items:flex-end;background:#3b4a45 url(/images/hero.webp) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,43,.55) 0%,rgba(15,31,43,.05) 30%,rgba(15,31,43,.35) 60%,rgba(15,31,43,.9) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:84px;padding-top:150px;width:100%}
+.hero h1{font-size:clamp(3rem,7.2vw,6rem);max-width:14ch;text-shadow:0 2px 24px rgba(0,0,0,.3)}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p.sub{font-size:clamp(1.1rem,1.6vw,1.3rem);max-width:600px;margin-top:20px;color:#e7ece9}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+
+/* band */
+.band{background:var(--night);color:#c9d5dc;padding:64px 0}
+.band .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.band h3{color:#fff;font-size:1.75rem;margin-bottom:8px}
+.band .num{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:1.2rem;display:block;margin-bottom:4px}
+
+/* intro */
+.intro{padding:120px 0 70px}
+.intro .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+.intro p{font-size:1.14rem;color:var(--muted);margin-bottom:18px}
+.intro p strong{color:var(--ink)}
+
+/* mill reuse */
+.mills{padding:40px 0 110px}
+.feature{border-radius:4px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(15,31,43,.6);margin-top:44px}
+.feature img{width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
+.two h3{font-size:2.2rem;color:var(--forest);margin-bottom:12px}
+.two p.body{color:var(--muted)}
+.points{list-style:none;margin-top:22px;display:grid;gap:14px}
+.points li{padding-left:28px;position:relative}
+.points li::before{content:"";position:absolute;left:0;top:10px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.points b{color:var(--ink)}
+.points span{color:var(--muted)}
+
+/* priorities */
+.priorities{background:var(--cream);padding:110px 0;border-top:1px solid #e6e0d2;border-bottom:1px solid #e6e0d2}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px}
+.pcard{background:#fff;border:1px solid #e6e0d2;border-radius:14px;padding:34px 26px;text-align:center}
+.pcard .n{font-family:"Cormorant Garamond",serif;font-size:3.2rem;color:var(--forest);background:var(--sage);width:96px;height:96px;border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;line-height:1}
+.pcard h3{font-size:1.75rem;color:var(--forest);margin-bottom:12px}
+.pcard p{color:var(--muted);font-size:.96rem}
+.ptag{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:22px;border-top:1px solid #cfd8cc;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--forest)}
+
+/* split */
+.split{padding:110px 0}
+.split .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.split .media{border-radius:4px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,31,43,.55)}
+.split p.body{color:var(--muted);font-size:1.08rem;margin-top:16px}
+
+/* connected */
+.connected{position:relative;color:#fff;background:#173322 url(/images/connected-maine.webp) center/cover no-repeat}
+.connected::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,28,20,.94) 0%,rgba(12,28,20,.78) 45%,rgba(12,28,20,.15) 100%)}
+.connected .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:140px}
+.connected h2{font-size:clamp(2.4rem,4.6vw,3.8rem);max-width:13ch;margin-top:12px}
+.connected .kicker{color:var(--gold2)}
+.connected p{max-width:540px;color:#d6e3da;font-size:1.1rem;margin-top:18px}
+
+/* services */
+.services{background:var(--night);color:#c9d5dc;padding:110px 0}
+.services h2{color:#fff}
+.services .kicker{color:var(--gold)}
+.services p.lead{color:#a9bac5}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.scard{background:var(--night2);border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:30px}
+.scard h3{color:#fff;font-size:1.55rem;margin-bottom:8px}
+.scard p{font-size:.96rem;color:#b4c3cc}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.15)}
+.how div{padding:22px 22px 0 0}
+.how b{display:block;color:var(--gold2);font-family:"Cormorant Garamond",serif;font-size:1.4rem}
+.how span{font-size:.94rem;color:#b4c3cc}
+
+/* steps */
+.steps{padding:110px 0}
+.steplist{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:52px;border-top:2px solid var(--forest)}
+.steplist li{padding:26px 26px 0 0}
+.steplist .n{font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--gold);line-height:1}
+.steplist h3{font-size:1.6rem;color:var(--forest);margin:12px 0 6px}
+.steplist p{color:var(--muted);font-size:.96rem}
+
+/* conservation */
+.cons{background:var(--forest);color:#dbe7df;padding:110px 0}
+.cons .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.cons h2{color:#fff;font-size:clamp(2.4rem,4.6vw,3.8rem)}
+.cons .kicker{color:var(--gold2)}
+.cons p{font-size:1.1rem}
+
+/* founder */
+.founder{padding:120px 0}
+.founder .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
+.photo{border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,31,43,.55)}
+.founder p{color:var(--muted);font-size:1.07rem;margin-top:16px}
+.company{display:flex;gap:22px;align-items:center;background:var(--night);border-radius:6px;padding:18px;margin-top:30px;color:#c9d5dc;text-decoration:none}
+.company img{width:170px;border-radius:4px}
+.company b{display:block;color:#fff;font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1.1}
+.company i{display:block;color:var(--gold2);font-style:normal;margin-top:4px}
+.company span{display:block;font-size:.88rem;margin-top:6px}
+.links{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px}
+.links a{font-weight:700;font-size:.93rem;text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px;color:var(--forest)}
+
+/* contact */
+.contact{background:var(--cream);padding:110px 0;text-align:center;border-top:1px solid #e6e0d2}
+.contact h2{margin-left:auto;margin-right:auto;max-width:16ch}
+.contact p.lead{margin-left:auto;margin-right:auto}
+.cways{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:36px}
+.cways a{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:260px;background:#fff;border:1px solid #e6e0d2;border-radius:6px;padding:20px 24px;text-decoration:none;text-align:left;transition:border-color .2s}
+.cways a:hover{border-color:var(--forest)}
+.cways small{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);font-weight:700}
+.cways strong{font-size:1.1rem;color:var(--ink)}
+footer{background:var(--night);color:#8ea1ad;font-size:.88rem;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#c9d5dc;text-decoration:none}
+
+@media (max-width:1000px){
+.intro .grid,.two,.split .grid,.cons .grid,.founder .grid{grid-template-columns:1fr;gap:40px}
+.pgrid,.sgrid{grid-template-columns:1fr 1fr}
+.steplist,.how{grid-template-columns:1fr 1fr;row-gap:26px}
+.band .grid{grid-template-columns:1fr;gap:28px}
+.photo{max-width:420px}
+}
+@media (max-width:860px){
+.nav ul{display:none;position:absolute;top:86px;left:16px;right:16px;background:var(--night);flex-direction:column;align-items:flex-start;padding:22px;border-radius:6px;gap:18px}
+.nav ul.open{display:flex}
+.menu-btn{display:block}
+}
+@media (max-width:620px){
+.pgrid,.sgrid,.steplist,.how{grid-template-columns:1fr}
+.intro{padding-top:80px}
+.mills{padding-bottom:80px}
+.priorities,.split,.services,.steps,.cons,.founder,.contact{padding:80px 0}
+.connected .wrap{padding-top:96px;padding-bottom:96px}
+.connected::before{background:rgba(12,28,20,.82)}
+.company{flex-direction:column;align-items:flex-start}
+.cways a{min-width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+<div class="wrap">
+<a class="logo" href="#top"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#e3b04b"/><path d="M12 48V30l10-6v8l10-6v8l10-6v20z" fill="#0f1f2b"/><rect x="44" y="14" width="6" height="34" fill="#0f1f2b"/></svg><span>Maine Revitalization<small>Initiative</small></span></a>
+<button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<ul id="menu">
+<li><a href="#idea">The idea</a></li>
+<li><a href="#mills">Mill reuse</a></li>
+<li><a href="#priorities">Priorities</a></li>
+<li><a href="#services">AI for towns</a></li>
+<li><a href="#about">About</a></li>
+<li><a class="btn btn-gold" href="#contact">Contact</a></li>
+</ul>
+</div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" role="img" aria-label="A brick paper mill on the Maine coast at sunrise, with a glowing network across the state">
+<div class="wrap">
+<p class="kicker" style="color:var(--gold2)">Maine Revitalization Initiative</p>
+<h1>Maine's paper mills built these towns. <em>They can do it again.</em></h1>
+<p class="sub">Bringing jobs back to rural Maine by giving abandoned paper mills a second life as data centers and solar farms.</p>
+<div class="ctas"><a class="btn btn-gold" href="#mills">See the plan</a><a class="btn btn-line" href="#contact">Get involved</a></div>
+</div>
+</section>
+
+<section class="band" aria-label="The idea in three parts">
+<div class="wrap grid">
+<div><span class="num">01</span><h3>Reuse the mills</h3><p>Start from sites that already exist instead of breaking new ground.</p></div>
+<div><span class="num">02</span><h3>Bring in new industry</h3><p>Data centers and solar farms, matched to what each site can support.</p></div>
+<div><span class="num">03</span><h3>Hire locally</h3><p>Jobs building, running and maintaining them, in the towns that need them most.</p></div>
+</div>
+</section>
+
+<section class="intro" id="idea">
+<div class="wrap grid">
+<div><p class="kicker">The idea</p><h2 class="big">Empty mills are not the end of the story.</h2></div>
+<div>
+<p>For generations, paper mills were the reason many Maine towns existed. When they closed, the jobs left, but the buildings, the land and the river frontage stayed behind.</p>
+<p><strong>The Maine Revitalization Initiative starts with what is already there.</strong> Mills were built where power and water were plentiful, on large industrial parcels. That is much of what today's data centers and solar farms look for.</p>
+<p>The goal is simple: put those sites back to work, and put the people of rural Maine back to work with them.</p>
+</div>
+</div>
+</section>
+
+<section class="mills" id="mills">
+<div class="wrap">
+<p class="kicker">Mill reuse</p>
+<h2 class="big">One mill. Two new industries.</h2>
+<p class="lead">A restored mill beside a modern data hall with solar on its roof: the kind of site the initiative wants to see in Maine's mill towns.</p>
+<figure class="feature"><img src="/images/mill-datacenter-solar.webp" width="1600" height="900" loading="lazy" alt="A restored brick mill with a clock tower beside a modern data center with solar panels on its roof, reflected in a river at dusk"></figure>
+<div class="two">
+<div id="data-centers">
+<h3>Data centers</h3>
+<p class="body">Computing keeps growing, and it needs room, power and a way to keep equipment cool. A mill on a Maine river can offer all three, and converting one gives an empty building a modern purpose.</p>
+<ul class="points">
+<li><b>Space that already exists.</b> <span>Large, strong buildings and open floors, without clearing new land.</span></li>
+<li><b>Power and water nearby.</b> <span>Mills were sited for heavy power use and river access.</span></li>
+<li><b>Lasting local jobs.</b> <span>Construction first, then technicians, facility staff and security.</span></li>
+</ul>
+</div>
+<div id="solar">
+<h3>Solar farms</h3>
+<p class="body">Many mill properties include wide, already-cleared land and large roofs, natural places for solar panels. Clean power made there can supply the grid, the town or a data center next door, without cutting into Maine's forests.</p>
+<ul class="points">
+<li><b>Cleared land and big roofs.</b> <span>Former industrial ground and flat mill roofs, ready for panels.</span></li>
+<li><b>A head start on the grid.</b> <span>Mills were built around heavy power, a starting point for sending energy out.</span></li>
+<li><b>Work and revenue.</b> <span>Installation and maintenance jobs, plus income from land that sits idle today.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="priorities" id="priorities">
+<div class="wrap">
+<p class="kicker">Stronger communities. Sustainable future.</p>
+<h2 class="big">Four priorities. One Maine.</h2>
+<div class="pgrid">
+<div class="pcard"><div class="n">01</div><h3>Coordinate Tourism</h3><p>Align destination marketing, visitor experience and infrastructure to grow sustainable tourism across Maine.</p></div>
+<div class="pcard"><div class="n">02</div><h3>Reuse Existing Assets</h3><p>Activate historic buildings, waterfronts, mills and underused properties to strengthen communities and save what matters.</p></div>
+<div class="pcard"><div class="n">03</div><h3>Build Local Production</h3><p>Grow value-added manufacturing, support small producers and build resilient supply chains rooted in Maine.</p></div>
+<div class="pcard"><div class="n">04</div><h3>Make It Easy to Adopt</h3><p>Simplify policies, reduce barriers and provide tools and incentives so communities and businesses can take action.</p></div>
+</div>
+<div class="ptag"><span>Economic growth</span><span>Environmental stewardship</span><span>Community well-being</span></div>
+</div>
+</section>
+
+<section class="split" id="production">
+<div class="wrap grid">
+<div class="media"><img src="/images/local-production.webp" width="1400" height="788" loading="lazy" alt="Glass-sided shipping containers growing mushrooms on shelves in a misty Maine forest"></div>
+<div>
+<p class="kicker">Build local production</p>
+<h2 class="big">Small, modular farms close to home.</h2>
+<p class="body">Container-sized growing units can produce food and natural materials in small spaces, from a mill yard to the edge of the woods. They create year-round work and keep more of what Maine makes in Maine.</p>
+</div>
+</div>
+</section>
+
+<section class="connected" role="img" aria-label="Illustrated map of Maine with glowing routes linking towns, lighthouses and a mill">
+<div class="wrap">
+<p class="kicker">Coordinate tourism</p>
+<h2>A state that works as one network.</h2>
+<p>When towns plan together, visitors stay longer and travel further. Linking coastal lighthouses, river towns and the north woods turns scattered stops into reasons to explore all of Maine.</p>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="wrap">
+<p class="kicker">Make it easy to adopt</p>
+<h2 class="big">AI automation for small towns and local offices.</h2>
+<p class="lead">Through Subtract Architect Studios, Michael helps town offices and small local businesses use AI automation and integration to cut costs and free up staff time for the work that needs a person.</p>
+<div class="sgrid">
+<div class="scard"><h3>Automate routine paperwork</h3><p>Forms, data entry and repetitive office tasks handled automatically, with people checking the results.</p></div>
+<div class="scard"><h3>Connect the systems you have</h3><p>Link existing software and spreadsheets so information is entered once and stays in sync.</p></div>
+<div class="scard"><h3>Answer common questions</h3><p>Assistants that help residents and customers find answers to routine questions any time of day.</p></div>
+<div class="scard"><h3>Reports and records</h3><p>Pull reports together and keep records organized without hours of manual work.</p></div>
+<div class="scard"><h3>Find the savings</h3><p>A plain look at where time and money go, and which tasks are worth automating first.</p></div>
+<div class="scard"><h3>Train your staff</h3><p>Hands-on help so the people in your office can use the tools with confidence.</p></div>
+</div>
+<div class="how">
+<div><b>1. Talk</b><span>A conversation about how your office works today.</span></div>
+<div><b>2. Review</b><span>Find the tasks that cost the most time.</span></div>
+<div><b>3. Pilot</b><span>Start small with one process and measure it.</span></div>
+<div><b>4. Grow</b><span>Expand what works and train your team.</span></div>
+</div>
+</div>
+</section>
+
+<section class="steps">
+<div class="wrap">
+<p class="kicker">How a mill comes back</p>
+<h2 class="big" style="max-width:18ch">A clear path from empty building to working site.</h2>
+<ol class="steplist">
+<li><div class="n">1</div><h3>Find the site</h3><p>Identify closed mills with the land, buildings and location to support new use.</p></li>
+<li><div class="n">2</div><h3>Study it</h3><p>Check power, grid connection, land, environmental cleanup and permits, one site at a time.</p></li>
+<li><div class="n">3</div><h3>Bring partners together</h3><p>Towns, property owners, energy and technology companies, and investors at one table.</p></li>
+<li><div class="n">4</div><h3>Build and hire locally</h3><p>Construction and long-term jobs filled by people who live in the region.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="cons" id="conservation">
+<div class="wrap grid">
+<div><p class="kicker">Conservation</p><h2>Build on what's built. Protect what's wild.</h2></div>
+<p>Reusing old industrial sites means less pressure on Maine's forests, rivers and open land. Every project that goes into a former mill is one that doesn't need to clear new ground. Conservation is part of the reason for this work, not an afterthought.</p>
+</div>
+</section>
+
+<section class="founder" id="about">
+<div class="wrap grid">
+<div class="photo"><img src="/images/michael-chaves.webp" width="800" height="1136" loading="lazy" alt="Michael Chaves, founder of the Maine Revitalization Initiative"></div>
+<div>
+<p class="kicker">The founder</p>
+<h2 class="big">Michael Chaves</h2>
+<p>Michael founded the Maine Revitalization Initiative to bring jobs back to rural communities by giving abandoned paper mills new life. He brings close to three decades of hands-on work in the trades and building operations, and today builds AI systems as the founder of Subtract Architect Studios.</p>
+<p>That mix of practical facility experience and modern technology is the thinking behind the initiative: start with real buildings, real power and real people, and use new industries to put them back to work.</p>
+<a class="company" href="https://www.subtractarchitect.com" rel="noopener"><img src="/images/subtract-architect-studios.webp" width="1000" height="558" loading="lazy" alt="Subtract Architect Studios logo"><div><b>Subtract Architect Studios</b><i>Intelligence by subtraction.</i><span>subtractarchitect.com</span></div></a>
+<div class="links"><a href="https://www.subtractarchitect.com" rel="noopener">Website</a><a href="https://github.com/michaelchaves-dev" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/michael-f-chaves-023a2b4b" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@subtractarchitectstudios" rel="noopener">YouTube</a></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<p class="kicker">Get involved</p>
+<h2 class="big">Have a mill, a town or a reason to help?</h2>
+<p class="lead">Whether you represent a community, own a former mill site, want to build solar or computing capacity in Maine, or want AI help for your office, let's talk.</p>
+<div class="cways">
+<a href="mailto:michaelfchaves@gmail.com?subject=Maine%20Revitalization%20Initiative"><small>Email</small><strong>michaelfchaves@gmail.com</strong></a>
+<a href="tel:+16172300760"><small>Phone</small><strong>617-230-0760</strong></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>&copy; 2026 Maine Revitalization Initiative. Founded by Michael Chaves, Subtract Architect Studios.</span>
+<span><a href="#mills">Mill reuse</a> &middot; <a href="#services">AI for towns</a> &middot; <a href="https://www.youtube.com/@subtractarchitectstudios" rel="noopener">YouTube</a> &middot; <a href="#contact">Contact</a></span>
+</div>
+</footer>
+
+<script>
+(function(){
+var b=document.querySelector(".menu-btn"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+m.addEventListener("click",function(e){if(e.target.closest("a")){m.classList.remove("open");b.setAttribute("aria-expanded","false")}});
+})();
+</script>
+</body>
+</html>
